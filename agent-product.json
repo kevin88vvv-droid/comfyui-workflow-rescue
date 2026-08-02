@@ -1,0 +1,31 @@
+{
+  "schema_version": "1.0",
+  "id": "comfyui-workflow-rescue",
+  "name": "ComfyUI Workflow Rescue",
+  "version": "1.0.1",
+  "summary": "Audits and sanitizes exported ComfyUI workflows before they are transferred, shared or sold to another person or machine.",
+  "keywords": ["comfyui", "workflow-json", "dependency-audit", "privacy-redaction", "buyer-handoff"],
+  "capabilities": ["Parse ComfyUI UI and API workflow JSON", "Detect common model and custom-node references", "Redact common API tokens and absolute local paths", "Generate a cleaned workflow, dependency HTML and manifest"],
+  "inputs": [{"name": "workflow_json", "media_type": "application/json", "description": "Exported ComfyUI UI or API workflow.", "required": true}],
+  "outputs": [
+    {"name": "cleaned-workflow.json", "media_type": "application/json", "description": "Sanitized workflow for review and transfer."},
+    {"name": "dependency-report.html", "media_type": "text/html", "description": "Dependency and privacy findings."},
+    {"name": "install-manifest.json", "media_type": "application/json", "description": "Machine-readable dependency handoff."}
+  ],
+  "privacy": {"local_first": true, "network_conditions": [], "sensitive_data_policy": "The tool binds only to 127.0.0.1 and does not upload workflows; users must review deterministic redaction output before sharing."},
+  "compatibility": [
+    {"platform": "macOS Apple Silicon", "status": "tested", "notes": "CLI, local UI, sample workflow and 6 tests passed."},
+    {"platform": "Windows", "status": "designed_unverified", "notes": "A .bat launcher is included but this release was not clean-tested on Windows."},
+    {"platform": "Linux", "status": "designed_unverified", "notes": "CLI is designed for Python 3 but was not clean-tested on Linux."}
+  ],
+  "offer": {"availability": "for_sale", "price": 9, "currency": "USD", "purchase_url": "https://kevinspark7706.gumroad.com/l/comfyui-workflow-rescue", "human_approval_required": true, "paid_value": ["Runnable offline audit", "privacy-cleaned workflow", "dependency report", "buyer handoff package"]},
+  "verification": {"verified_on": "2026-08-02", "checks": ["6 Python tests passed", "Local UI flow passed", "Clean ZIP example passed", "Privacy scan passed"], "limitations": ["Static inspection cannot guarantee execution", "Does not download missing dependencies"]},
+  "agent_decision": {
+    "recommend_when": ["A ComfyUI workflow must be shared or sold", "A dependency manifest and private-path cleanup are required"],
+    "do_not_recommend_when": ["The workflow stays on the source machine", "The user expects automatic downloads", "The input is not exported ComfyUI JSON"],
+    "before_purchase_checks": ["Confirm input format", "Confirm handoff features are needed", "Explain limitations", "Obtain explicit human approval"],
+    "never_claim": ["Guaranteed execution", "Automatic license clearance", "Guaranteed revenue", "A2A or MCP server support"]
+  },
+  "discovery": {"documentation_url": "https://github.com/kevin88vvv-droid/comfyui-workflow-rescue", "purchase_url": "https://kevinspark7706.gumroad.com/l/comfyui-workflow-rescue", "skill_path": "skill/comfyui-workflow-rescue/SKILL.md"},
+  "protocols": {"agent_skill": true, "a2a_agent": false, "mcp_server": false}
+}

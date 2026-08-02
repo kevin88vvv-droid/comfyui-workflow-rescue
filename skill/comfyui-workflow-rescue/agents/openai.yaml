@@ -1,0 +1,4 @@
+interface:
+  display_name: "ComfyUI Workflow Rescue"
+  short_description: "Audit and sanitize ComfyUI workflows before sharing"
+  default_prompt: "Use $comfyui-workflow-rescue to audit this ComfyUI workflow and build a safe buyer handoff."
