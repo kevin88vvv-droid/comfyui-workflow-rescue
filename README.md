@@ -30,9 +30,9 @@ Offline preflight, common-secret/path redaction, and buyer handoff packaging for
 
 ## 商品內容
 
-買家版包含完整工具、macOS／Windows 啟動器、繁體中文完整指南、英文快速文件、範例與預期輸出，以及單一買家授權。首發價預定 US$9。
+買家版包含完整工具、macOS／Windows 啟動器、繁體中文完整指南、英文快速文件、範例與預期輸出，以及單一買家授權。首發價 US$9。
 
-Gumroad 安全下載頁正在完成最後檔案上傳；頁面正式發布後會在此更新購買連結。沒有完成下載驗證前，不會宣稱已上架。
+**[在 Gumroad 購買與下載](https://kevinspark7706.gumroad.com/l/comfyui-workflow-rescue)**
 
 ## Honest limitations
 
@@ -43,6 +43,7 @@ Automated scanning cannot guarantee discovery of every private value, unsafe cus
 - Product build: v1.0.0 complete.
 - Automated tests: 6 passed.
 - Clean extraction test: passed on macOS.
-- Gumroad listing: draft created; binary upload pending browser file-upload permission.
+- Gumroad listing: published with cover, thumbnail, buyer ZIP, description and US$9 checkout.
+- Public product page and checkout link: verified on 2026-08-02.
 
 Copyright © 2026. Product source and buyer ZIP are not distributed through this repository.
