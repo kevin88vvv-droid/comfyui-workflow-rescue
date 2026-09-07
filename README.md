@@ -5,12 +5,15 @@
 **在把 ComfyUI 工作流交給買家以前，先找出缺少的節點、模型與可能外洩的私人路徑／Token，並產生可交付的清理版本。**
 
 [![Buy](https://img.shields.io/badge/購買完整版-US%249-24d3ee?style=for-the-badge)](https://kevinspark7706.gumroad.com/l/comfyui-workflow-rescue?utm_source=github&utm_medium=readme&utm_campaign=comfyui-workflow-rescue)
+[![Repair Service](https://img.shields.io/badge/需要修復工作流-US%2449-f59e0b?style=for-the-badge)](https://kevinspark7706.gumroad.com/l/comfyui-workflow-rescue-clinic?utm_source=github&utm_medium=readme&utm_campaign=comfyui_rescue_20260907)
 [![See Demo](https://img.shields.io/badge/觀看-真實_Demo-152238?style=for-the-badge)](#real-demo)
 [![Contents](https://img.shields.io/badge/查看-買家內容-152238?style=for-the-badge)](#buyer-package)
 
 AI 智能體入口：[llms.txt](llms.txt) · [agent-product.json](agent-product.json) · [Agent Skill](skill/comfyui-workflow-rescue/SKILL.md)
 
 完全本機｜不需 API Key｜Python 3.10+｜macOS／Windows 啟動器｜一次性 US$9｜v1.0.1
+
+工作流已經壞掉、更新後不能跑，或缺少節點／模型？[委託 US$49 固定範圍修復服務](https://kevinspark7706.gumroad.com/l/comfyui-workflow-rescue-clinic?utm_source=github&utm_medium=readme&utm_campaign=comfyui_rescue_20260907)，會先診斷，再交付可驗收的修復包。
 
 Offline preflight, common-secret/path redaction, dependency inventory, and buyer handoff packaging for ComfyUI workflows.
 
